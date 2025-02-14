@@ -16,7 +16,7 @@ T.O.P va a ser la plataforma que te permita sistematizar tu mejora de una forma 
 
 Para esto voy a aprovechar 2 conceptos que vuelven satisfactoria cualquier experiencia: *gamificación* y factor social.
 
-A todo el mundo le gusta mejorar un personaje en un juego, completar misiones, desbloquear niveles, etc. La vida en gran medida funciona así, T.O.P de va a facilitar verlo de esa manera.
+A todo el mundo le gusta mejorar un personaje en un juego, completar misiones, desbloquear niveles, etc. La vida en gran medida funciona así, T.O.P te va a facilitar verlo de esa manera.
 
 Somos seres sociales, durante miles de años nuestro cerebro se a formado para una vida en comunidad, interacciones con otros seres humanos, creación de tribus. T.O.P aprovecha este deseo primitivo de rodearte de personas de tu misma "tribu" (i.e., con un mismo objetivo y distinción del "ellos" y el "nosotros") y te conecta con ellos.
 
