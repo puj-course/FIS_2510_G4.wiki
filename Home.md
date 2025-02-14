@@ -7,7 +7,7 @@ El problema que identifiqué es que aunque todos tenemos acceso a la misma infor
 
 Entonces la pregunta es: cómo puedo aprovechar las capacidades, portabilidad y dependencia existente del teléfono de las personas, para que cada día sean mejores en lo que ellos miden como "mejor" y también en lo que el mundo demanda: *high-performers*.
 
-Cómo hago que la disciplina y el esfuerzo sea más fácil que acostarte a mover un dedo y consumir durante horas contenido minuciosamente pensado para tenerte  satisfecho?
+Cómo hago que la disciplina y el esfuerzo sea más fácil que acostarte a mover un dedo y consumir durante horas contenido minuciosamente pensado para tenerte  entretenido?
 
 No lo puedo hacer más fácil, lo puedo hacer más satisfactorio.
 
