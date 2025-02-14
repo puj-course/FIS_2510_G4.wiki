@@ -18,7 +18,7 @@ Para esto voy a aprovechar 2 conceptos que vuelven satisfactoria cualquier exper
 
 A todo el mundo le gusta mejorar un personaje en un juego, completar misiones, desbloquear niveles, etc. La vida en gran medida funciona así, T.O.P te va a facilitar verlo de esa manera.
 
-Somos seres sociales, durante miles de años nuestro cerebro se a formado para una vida en comunidad, interacciones con otros seres humanos, creación de tribus. T.O.P aprovecha este deseo primitivo de rodearte de personas de tu misma "tribu" (i.e., con un mismo objetivo y distinción del "ellos" y el "nosotros") y te conecta con ellos.
+Somos seres sociales, durante miles de años nuestro cerebro se ha formado para una vida en comunidad, interacciones con otros seres humanos, creación de tribus. T.O.P aprovecha este deseo primitivo de rodearte de personas de tu misma "tribu" (i.e., con un mismo objetivo y distinción del "ellos" y el "nosotros") y les ofrece un lugar para conectar.
 
 ## 🌟 3. Funcionalidades principales:
 
@@ -30,14 +30,14 @@ Por cada reto que completes o en el que crees una racha, vas a obtener *Edge*, q
 
 Tu página de perfil va a contener tu historico de rendimiento, *badges* por tus retos completados, rachas de tus retos activos, las metas que te pusiste para diferentes rangos de tiempo (día, semana, mes, año) y cómo va tu progreso en ellas; y tu historial de publicaciones.
 
-Cada día, para darlo por terminado, puedes hacer una publicación en la página de **tribe** o comunidad con todas tus estadísticas del día automáticamente cargadas por ti: los *proofs-of-completion" de las actividades de tus retos activos que son fotos y texto, tus objetivos del día y el progreso en ellos, tus retos activos y el progreso en ellos y finalmente puedes añadir una reflexión. Esta publicación quedará guardada en tu página de perfil y también en la página de comunidad para que otros miembros la puedan ver, aprender de ti, motivarse y darte feedback.
+Cada día, para darlo por terminado, puedes hacer una publicación en la página de **tribe** o comunidad con todas tus estadísticas del día automáticamente cargadas por ti: los *proofs-of-completion* de las actividades de tus retos activos que son fotos y texto, tus objetivos del día y el progreso en ellos, tus retos activos y el progreso en ellos y finalmente puedes añadir una reflexión. Esta publicación quedará guardada en tu página de perfil y también en la página de comunidad para que otros miembros la puedan ver, aprender de ti, motivarse y darte feedback.
 
 ## 🎯 4. Visión al largo plazo 
-Este es un proyecto que busco llevar a las manos de usuarios reales y mejorar continuamente para conseguir eso que ninguna charla motivacional consigue al largo plazo, que actúes, y que lo hagas por mucho tiempo aun cuando la motivación muera.
+Este es un proyecto que busco llevar a las manos de usuarios reales y mejorar continuamente para conseguir eso que ninguna charla motivacional consigue al largo plazo: que actúes y que lo hagas por mucho tiempo aún cuando la motivación muera.
 
 He pensado en funcionalidades extra:
 
-* Sistema de reputación: sería una apliación del sistema de Edge, dandole más recompensas al usuario qué más Edge acumule.
+* Sistema de reputación: sería una ampliación del sistema de Edge, dándole más recompensas al usuario qué más Edge acumule, debo pensarla mucho porque no quiero crear el mismo efecto psicológico negativo de otras redes sociales ni fomentar la trampa.
 * Mentor AI: un modelo de AI que analice todos tus datos en la aplicación y pueda darte recomendaciones personalizadas sobre cómo mejorar basado en tus patrones de comportamiento, sean constructivos o destructivos.
 * Retos creados por la comunidad: esta es una de las funcionalidades que más me llama la atención, que los mismos usuarios puedan crear retos y otros participar en ellos.
 * Plan Premium: una sola suscripción que te permita número ilimitado de retos activos, número iliminado de publicaciones privadas, acceso a Mentor AI, posibilidad de crear tus retos personalizados, un badge en tu perfil a forma de "verificación", entre otras funcionalidades.
